@@ -1,6 +1,6 @@
 ---
 pagetitle: "SingleBell"
-description-meta: "SingleBell is an iPhone kettlebell app, on the App Store: the day's practice dealt fresh each morning, the classic protocols, a builder for your own sessions, and the running practice on your Lock Screen and Apple Watch. No account, no analytics, and no network code — it collects nothing."
+description-meta: "SingleBell is an iPhone kettlebell app, on the App Store: the day's practice drawn fresh each morning, the classic protocols, short single-move sessions, a builder for your own, and the running practice on your Lock Screen and Apple Watch. No account, no analytics, and no network code — it collects nothing."
 image: images/singlebell/social-card.png
 toc: true
 toc-title: "On this page"
@@ -18,7 +18,7 @@ toc-title: "On this page"
 ::: {.sb-hero-text}
 # SingleBell {.sb-name}
 
-[A kettlebell practice app for iPhone. One bell, six classic protocols, a builder for your own sessions — and the practice on your Lock Screen and your wrist while your hands are full.]{.sb-sub}
+[A kettlebell practice app for iPhone. One bell, a practice drawn fresh each morning, six classic protocols, seven ten-minute sessions of one move, a builder for your own — and the practice on your Lock Screen and your wrist while your hands are full.]{.sb-sub}
 
 [Download on the App Store →](https://apps.apple.com/app/singlebell-kb-practice/id6805588015){.pill .store} [iPhone · iOS 18 or later]{.pill}
 :::
@@ -30,7 +30,7 @@ counts it with you, and gets out of the way.
 Native SwiftUI. No dependencies. No network code. No account.
 
 ::: {.shots}
-![Today's Practice, dealt each morning](images/singlebell/home.png){group="shots"}
+![Today: the Classics, the week, the day's card and the Minimalist dials](images/singlebell/home.png){group="shots"}
 
 ![Every card opens its chalkboard before it starts anything](images/singlebell/chalkboard.png){group="shots"}
 
@@ -41,24 +41,23 @@ Native SwiftUI. No dependencies. No network code. No account.
 
 ## What it does
 
-**Today's Practice.** One card each morning: a short warm-up chosen for the day's lift,
-the lift itself — clean & press, one-arm swings or the snatch, whichever you have
-practised least recently — then the same few lifts at every practice: a press, a row, a
-squat, a plank and a carry, each lift with its own rest, chalked on the board with an
-honest estimate of what it costs. Every practice swings or snatches at least forty times
-(a Clean & Press Day swings after its presses); the presses come in sets of two to five,
-the row and the squat in tens. It needs one bell you can press at
-least twice a side. Run it at your own pace, striking each set as you finish it, or timed,
-on the clock — one switch on the card. The snatch and the clean & press wait until you have
-done two swing practices. Rest when you decide to: the app never declares a rest day, and
-the week beside the date shows what it has had. Tap Light, Right or Heavy when you finish:
-two light days at a step move the next practice on a step, Right keeps it, Heavy steps it
-back, and Heavy at the first step deals a shorter day. When the top step stays light, the
-card asks whether a heavier bell is to hand. Short is the same day at fewer sets, never
-under forty swings or snatches. The day is dealt once and holds until midnight — finishing it
-resolves the card in place rather than moving it under your feet. Either side of Start
-are two doors: open the day in the Builder and make it yours, or keep it in your Library
-as dealt.
+**Today's Practice.** One card each morning, drawn fresh: a short warm-up chosen for the
+day's lift, the lift itself — swings, or the clean & press, whichever you have practised
+least recently — then a press, a pull and a squat, two or three of them done in turn, one
+after another with a short rest after each so one lift rests while the next works, then a
+plank and a carry. Each morning draws the reps (three to five a set, a side), the sets, the
+swing grip and size, and now and then push-ups in place of the press, so no two days are
+quite alike — and it all comes chalked on the board with an honest estimate of what it
+costs, about 35 to 40 minutes on a Standard day. It needs one bell you can press five
+times a side with a rep or two to spare. Run it at your own pace, striking each set as you
+finish it, or timed, on the clock — one switch on the card. The clean & press waits until
+you have done two swing practices. Rest when you decide to: the app never declares a rest
+day, and the week beside the date shows what it has had. Tap Light, Right or Heavy when you
+finish: after Light the next day draws more sets, after Heavy it is Short, the same lifts at
+fewer sets, and after a run of light days the card asks once whether a heavier bell is to
+hand. The day is dealt once and holds until midnight — finishing it resolves the card in
+place rather than moving it under your feet. Either side of Start are two doors: open the
+day in the Builder and make it yours, or keep it in your Library as dealt.
 
 **Start here.** A fresh install carries one more card: a first practice in the app, not a
 first bell — ten minutes of two-hand swings, three sets at your own pace, a minute between
@@ -68,7 +67,7 @@ or it goes after three practices.
 **The week, beside the date.** Seven tally strokes, filled for the days you practised. A
 tap opens the practice calendar — the strokes under each day you trained, the one word you
 gave each practice, and the last six you ran, ready to run again. A chalkboard remembers
-too: "Last Snatch Day 4 days ago · 8 sets · felt heavy".
+too: "Last Swing Day 5 days ago · 15 sets · felt light".
 
 **A reference.** Every move in the app has its own figure and a sheet — what it is, four
 cues, the mistakes to watch for, how the board counts it — one tap from anywhere the move
@@ -172,6 +171,20 @@ swings, jumping jacks otherwise, the trio under it — for two rounds: each move
 station on the clock, or one block marked down with a tap on a board. About seven minutes
 in front of a classic.
 
+## Minimalist
+
+Seven short sessions of one move, none longer than ten minutes, under the day's card:
+100 snatches or 100 swings in five minutes; 150 or 200 swings, 10 get-ups, 40 clean &
+presses or 50 goblet squats in ten. Each tile is a dial — the room's ring with the minutes
+inside — over the count and the lift.
+
+One switch runs all seven. **Timed**, the count is cut into sets at the top of every
+minute or every 30 seconds, and the dial shows it cut into those sets. **At your own pace**
+the whole time is one countdown that chimes each minute, the count broken up however you
+like, and nothing to tap. Every session opens its chalkboard first, is logged like any
+practice, and counts toward the day's rotation as a classic does — a swing session is a
+swing day.
+
 ## Make your own
 
 ::: {.shot-right}
@@ -189,17 +202,18 @@ a clock is the special case, not the shape.
 Timed, each block decides how the clock treats it: one timer on the whole block (Tabata,
 EMOM, AMRAP), or a timer on each move as stations, with its own rest, its own number of
 rounds and a minute between them. Every number is dialled, not picked off a list. Blocks
-reorder, collapse, and stack into a session as long as you need. Shuffle deals the day's own
-shape around another lift, at your step, to start from, and anything you build can be saved to Library and run again. A half-built
+reorder, collapse, and stack into a session as long as you need. Shuffle deals the other
+day's shape, drawn fresh each tap, to start from, and anything you build can be saved to Library and run again. A half-built
 session is still there when you come back to it, that day.
 
 **The Intervals Timer.** Just a clock, no moves: work and rest in rounds, rounds in sets, a
 breather between sets — from 20/10 to 60/30 in one tap, every number dialled after that,
 and the whole thing read back to you in one sentence before you start.
 
-**Mobility sessions.** Short sessions for the days in between, each on its own card:
-Hip Bridges, Prying Squat & Halos — the round that opens Swings & Get-Ups — and others
-like it, at your own pace.
+**Mobility sessions.** Three short sessions for the days in between, the same every day,
+each with a job of its own: Hip Bridges, Prying Squat & Halos — the round that opens
+Swings & Get-Ups — before the bell; Jacks, Squats & Lunges for a pulse; and Greatest
+Stretch & Good Mornings to open up after a desk day or a heavy one. Own pace.
 
 ## Accessibility
 
