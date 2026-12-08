@@ -63,6 +63,13 @@
     "text": "The classics\nThe protocols the kettlebell world already runs, each named for what it asks and adjustable before you start.\n\n\n\n\nEach classic is named for what it asks\n\n\n\nSwings & Get-Ups — 100 swings, then 10 get-ups. Ten sets of ten on the minute, then one get-up a minute for ten.\nSwings and Power Push-Ups — power in short bursts with generous rest: swings and power push-ups, or snatches alone, chosen on the board.\nClean & Press Ladder — ladders of one-arm clean & press, one to five a side, pull-ups between rungs. Own pace, no clock.\nHand-to-Hand Swings — one heavy bell, four hand-to-hand swings on the minute, twenty minutes.\nClean & Press and Squats — clean and press, swing across, press the other side, squat. The lead side swaps every minute.\nSwings, Squats & Push-Ups — swings hold at fifteen every set while squats and push-ups ladder down to one. Pick five sets or ten.\nEach one can be re-paced on the slate before it starts: run Swings & Get-Ups on the minute or at your own pace, swap the get-up out if you haven’t learned it yet, run Swings and Power Push-Ups as snatches alone, tighten Hand-to-Hand Swings to every thirty seconds, lengthen or shorten Clean & Press and Squats or run it on 45- or 90-second rounds, end the Clean & Press Ladder on ten minutes of swings or snatches, choose the set count for Swings, Squats & Push-Ups.\nWarm up first. Every board carries the switch, on until you turn it off. Swings & Get-Ups warms up on its own trio. Everything else takes a round dealt for what follows — the world’s greatest stretch before anything that goes overhead, good mornings before swings, jumping jacks otherwise, the trio under it — for two rounds: each move its own station on the clock, or one block marked down with a tap on a board. About seven minutes in front of a classic."
   },
   {
+    "objectID": "singlebell.html#minimalist",
+    "href": "singlebell.html#minimalist",
+    "title": "SingleBell",
+    "section": "Minimalist",
+    "text": "Minimalist\nSeven short sessions of one move, none longer than ten minutes, under the day’s card: 100 snatches or 100 swings in five minutes; 150 or 200 swings, 10 get-ups, 40 clean & presses or 50 goblet squats in ten. Each tile is a dial — the room’s ring with the minutes inside — over the count and the lift.\nOne switch runs all seven. Timed, the count is cut into sets at the top of every minute or every 30 seconds, and the dial shows it cut into those sets. At your own pace the whole time is one countdown that chimes each minute, the count broken up however you like, and nothing to tap. Every session opens its chalkboard first, is logged like any practice, and counts toward the day’s rotation as a classic does — a swing session is a swing day."
+  },
+  {
     "objectID": "singlebell.html#make-your-own",
     "href": "singlebell.html#make-your-own",
     "title": "SingleBell",
@@ -320,12 +327,5 @@
     "title": "Work",
     "section": "",
     "text": "Skip to content\n\n\n\n\n\n\nClinical Trial Design Workbench\nPractice group sequential and adaptive trial design on the real rpact API, with the reproducing R code under every result.\nOpen the app · the tutorial\n\n\nSingleBell\nA kettlebell practice app for iOS. One bell, the day’s practice dealt each morning, and nothing that collects anything about you.\n\n\nJholok\nA stock-counting app for a jewellery shop: a catalogue, a stock ledger, and counts compared with the ledger before anything changes.\nComing soon to iOS · the user guide"
-  },
-  {
-    "objectID": "singlebell.html#minimalist",
-    "href": "singlebell.html#minimalist",
-    "title": "SingleBell",
-    "section": "Minimalist",
-    "text": "Minimalist\nSeven short sessions of one move, none longer than ten minutes, under the day’s card: 100 snatches or 100 swings in five minutes; 150 or 200 swings, 10 get-ups, 40 clean & presses or 50 goblet squats in ten. Each tile is a dial — the room’s ring with the minutes inside — over the count and the lift.\nOne switch runs all seven. Timed, the count is cut into sets at the top of every minute or every 30 seconds, and the dial shows it cut into those sets. At your own pace the whole time is one countdown that chimes each minute, the count broken up however you like, and nothing to tap. Every session opens its chalkboard first, is logged like any practice, and counts toward the day’s rotation as a classic does — a swing session is a swing day."
   }
 ]
